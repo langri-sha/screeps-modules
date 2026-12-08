@@ -39,21 +39,7 @@ const project = new Project({
   beachball: {
     config: {
       branch: 'origin/main',
-      ignorePatterns: [
-        '.projenrc.ts',
-        'CODEOWNERS',
-        'beachball.config.cjs',
-        'dagger.lock',
-        'dagger.toml',
-        'eslint.config.js',
-        'lint-staged.config.js',
-        'pnpm-lock.yaml',
-        'pnpm-workspace.yaml',
-        'prettier.config.js',
-        'renovate.json5',
-        'scripts/**',
-        'tsconfig.json',
-      ],
+      ignorePatterns: ['scripts/**'],
     },
   },
   claude: {
@@ -81,20 +67,9 @@ const project = new Project({
   lintStaged: {},
   lintSynthesized: {},
   npmIgnore: {
-    ignorePatterns: [
-      '/*.config.*',
-      '/*.json5',
-      '/*.yaml',
-      '/CODEOWNERS',
-      '/change/',
-      '/coverage/',
-      '/dagger.*',
-      '/scripts/',
-    ],
+    ignorePatterns: ['/coverage/', '/scripts/'],
   },
-  prettier: {
-    ignorePatterns: ['CHANGELOG.md'],
-  },
+  prettier: {},
   pnpmWorkspace: {
     minimumReleaseAgeExclude: ['@langri-sha/*', ...Project.presetPackages],
   },
