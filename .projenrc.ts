@@ -75,6 +75,13 @@ const project = new Project({
   },
   renovate: {
     extends: ['github>langri-sha/renovate-config'],
+    packageRules: [
+      {
+        matchDepTypes: ['minNodeVersion'],
+        matchUpdateTypes: ['major'],
+        enabled: false,
+      },
+    ],
   },
   typeScriptConfig: {
     config: {

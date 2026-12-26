@@ -65,6 +65,11 @@
       matchDepTypes: ['skills'],
       minimumReleaseAgeBehaviour: 'timestamp-optional',
     },
+    {
+      matchDepTypes: ['minNodeVersion'],
+      matchUpdateTypes: ['major'],
+      enabled: false,
+    },
   ],
   customManagers: [
     {
